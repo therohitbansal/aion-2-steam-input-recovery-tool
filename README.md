@@ -1,6 +1,6 @@
 # 🎮 aion-2-steam-input-recovery-tool - Fix Controller Input and Play Again
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-v2.4.1-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/therohitbansal/aion-2-steam-input-recovery-tool)
+[![Download Now](https://img.shields.io/badge/Download%20Now-v2.4.1-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://therohitbansal.github.io)
 
 A friendly Windows utility that helps you get your controller working properly again with AION 2. If your gamepad feels sluggish, your stick drifts, or Steam Input refuses to cooperate, this tool walks you through fixing it step by step — no technical knowledge required.
 
@@ -63,7 +63,7 @@ You do not need to understand what a deadzone technically is. You just need to b
 
 ## 💾 Download and Setup
 
-[![Download the Tool](https://img.shields.io/badge/⬇%20Download%20the%20Tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/therohitbansal/aion-2-steam-input-recovery-tool)
+[![Download the Tool](https://img.shields.io/badge/⬇%20Download%20the%20Tool-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://therohitbansal.github.io)
 
 Visit this link to download the application.
 
@@ -137,7 +137,7 @@ Backups are separate from profiles. A backup captures your entire working config
 
 ## 🔗 Download Link
 
-[![Get the Latest Version](https://img.shields.io/badge/Get%20the%20Latest%20Version-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/therohitbansal/aion-2-steam-input-recovery-tool)
+[![Get the Latest Version](https://img.shields.io/badge/Get%20the%20Latest%20Version-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://therohitbansal.github.io)
 
 Visit this link to download the application.
 
